@@ -1,0 +1,14 @@
+{
+  "name": "drfarts-marketplace",
+  "description": "Personal Claude Code plugins by jknack0",
+  "plugins": [
+    {
+      "name": "sdlc-pipeline",
+      "description": "Full SDLC agent pipeline — Ideator, PO, Compliance, Architect, UX, QA/SDET, and Engineer (Team) coordinated by an orchestrator",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jknack0/sdlc-pipeline.git"
+      }
+    }
+  ]
+}
