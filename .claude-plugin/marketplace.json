@@ -1,6 +1,9 @@
 {
   "name": "drfarts-marketplace",
   "description": "Personal Claude Code plugins by jknack0",
+  "owner": {
+    "name": "jknack0"
+  },
   "plugins": [
     {
       "name": "sdlc-pipeline",
