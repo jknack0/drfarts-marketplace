@@ -12,6 +12,14 @@
         "source": "url",
         "url": "https://github.com/jknack0/sdlc-pipeline.git"
       }
+    },
+    {
+      "name": "trading-agents",
+      "description": "Modular agent framework for algorithmic trading — data integrity, feature engineering, backtesting, risk management, regime detection, and walk-forward validation",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jknack0/trading-pipeline.git"
+      }
     }
   ]
 }
